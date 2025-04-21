@@ -20,7 +20,7 @@ mfiles := $(wildcard examples/Makefile.*)
 vname := faust-$(version)-$(shell date +%y%m%d.%H%M%S)
 zname := faust-$(version)
 
-.PHONY: all world benchmark remote ios ios-llvm wasm sound2faust
+.PHONY: all world benchmark remote ioslib wasm sound2faust
 
 # The main targets
 
