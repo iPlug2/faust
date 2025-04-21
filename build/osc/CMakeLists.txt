@@ -116,7 +116,7 @@ else()
 endif()	
 
 if (IOS)
-	set_target_properties(oscstatic PROPERTIES OUTPUT_NAME OSCFaust.ios)
+	set_target_properties(oscstatic PROPERTIES OUTPUT_NAME OSCFaust)
 	# on iOS, assume little_endian
 	target_compile_definitions (oscstatic PRIVATE -DOSC_HOST_LITTLE_ENDIAN=1)
 

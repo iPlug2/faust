@@ -115,7 +115,7 @@ else()
 endif()	
 
 if (IOS)
-	set_target_properties(faustmachinestatic PROPERTIES OUTPUT_NAME FaustMachine.ios)
+	set_target_properties(faustmachinestatic PROPERTIES OUTPUT_NAME FaustMachine)
 endif()	
 
 ####################################
